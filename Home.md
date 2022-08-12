@@ -1,20 +1,37 @@
-# Welcome to the WordGen wiki!
+# WORD-GEN
+**As the name might ring a bell of something related to WordLists, WordGen is actually a WordList Generator that's where it got it's name...
+In its current state, WordGen can be called as java based WordList Generator.**
 
-**Current Version: 1.0.1**
+WordGen is purely based on Java as a base and uses a different approach to make the WordList.
 
-**Future plans:**
-**1. Add a GUI**
 
-**2. Make it simpler**
+## Installation
+1. Install Dependencies
+ `sudo apt install openjdk-17`
+2. Now clone the project using git clone
+`git clone https://github.com/CY-Jacker/WordGen.git`
+3. Go to the Folder
+`cd WordGen`
+4. Run the script
+`java WordGen.java`
 
-**3. Add more functions**
+***
 
-**4. Make it a standalone app**
 
-**5. Make a website with its core concepts**
+## Features
+1. It is super easy to use and with each version the devs are focused to make in easier.....
+2. Multiple modes to choose for passwords including- Number only, Entire Random, Keyword Based ,etc..... 
+3. Is in development as of now and will keep improving over time...
 
-**6. Learn more**
+***
 
-Description: With people having a lot of passwords, hackers can't sit back and write wordlists for cracking the passwords by themselves all day, at this point my wordlist maker; WordGen comes in place giving the ethical hacker a easy and quick way to make wordlist. It has got keyword based wordlist, random wordlists and with time it will have alot more options in it. Not only a Command line app but I am planning to make a standalone GUI based app over it and even a website.
+## Future Goals
+1. Add more modes.
+2. Overhaul the entire algorithm.
+3. Add GUI.
+4. Create a Web-Version of it.
+5. Make it easier.
+6. Make it the best WordList generator.
 
-AIM: WordGen is aimed to be a really easy and good way of making a wordlist. The upcoming versions will soon add more features as well an even easier way to use.
+***
+
